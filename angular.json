@@ -46,7 +46,7 @@
               "budgets": [
               ],
               "outputHashing": "none",
-              "optimization": false
+              "optimization": true
             },
             "development": {
               "baseHref": "/mfe1/",
